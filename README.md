@@ -116,9 +116,10 @@
 #### US11 – Consultar os meus torneios
 > **Como** jogador, **quero** ver a lista dos meus torneios **para** acompanhar aqueles em que participo.
 
+- **Pré-condição:** o jogador já escolheu um nickname (sem isso o site mostra *"You are not authenticated"*).
 - **Critérios de aceitação:**
     - O menu tem a opção `"My tournaments"`.
-    - Ao clicar, o URL passa a conter `/en/t/my-tournaments`.
+    - Ao clicar, o URL passa a conter `/en/t/my-tournaments` e o título da página é `"My tournaments"`.
 
 #### US12 – Consultar as opções para remover anúncios
 > **Como** jogador, **quero** conhecer o plano que remove os anúncios **para** decidir se vale a pena subscrever.

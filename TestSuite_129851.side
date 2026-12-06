@@ -1,0 +1,297 @@
+{
+  "id": "031d9ea4-f073-4023-84dd-ac1acd6ec35b",
+  "version": "2.0",
+  "name": "TestSuite_129851",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "14680749-e55d-4722-bb06-c5930fa2dc65",
+    "name": "UserStoryTest1",
+    "commands": [{
+      "id": "49b89e13-165b-4115-8db8-d4fab8ff86f2",
+      "comment": "Abrir pagina do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "10f3c024-e602-407e-9c0f-5ca0db7ccbd4",
+      "comment": "Inicializar dimensao da janela",
+      "command": "setWindowSize",
+      "target": "1051x797",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "eee5b7d6-7ac7-4341-82be-49ac53cd6955",
+      "comment": "Verificar titulo das regras",
+      "command": "assertText",
+      "target": "css=.cms-content > h2:nth-child(2)",
+      "targets": [
+        ["css=.cms-content > h2:nth-child(2)", "css:finder"],
+        ["xpath=//h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Rules of Battleship game online')]", "xpath:innerText"]
+      ],
+      "value": "Rules of Battleship game online"
+    }, {
+      "id": "99c319dd-a620-41da-8e63-edad8b1d915a",
+      "comment": "Verificar arma Big missile",
+      "command": "assertText",
+      "target": "css=strong:nth-child(3)",
+      "targets": [
+        ["css=strong:nth-child(3)", "css:finder"],
+        ["xpath=//strong[2]", "xpath:position"],
+        ["xpath=//strong[contains(.,'Big missile')]", "xpath:innerText"]
+      ],
+      "value": "Big missile"
+    }, {
+      "id": "32757f65-8bcd-4bc5-bf66-95d0ef3a5ea6",
+      "comment": "Verificar arma Missile rain",
+      "command": "assertText",
+      "target": "css=strong:nth-child(5)",
+      "targets": [
+        ["css=strong:nth-child(5)", "css:finder"],
+        ["xpath=//strong[3]", "xpath:position"],
+        ["xpath=//strong[contains(.,'Missile rain')]", "xpath:innerText"]
+      ],
+      "value": "Missile rain"
+    }, {
+      "id": "783b647b-aa13-4ad1-ba3c-2922239cacfa",
+      "comment": "Verificar arma Nuclear missile",
+      "command": "assertText",
+      "target": "css=strong:nth-child(7)",
+      "targets": [
+        ["css=strong:nth-child(7)", "css:finder"],
+        ["xpath=//strong[4]", "xpath:position"],
+        ["xpath=//strong[contains(.,'Nuclear missile')]", "xpath:innerText"]
+      ],
+      "value": "Nuclear missile"
+    }, {
+      "id": "49031e05-1db9-4eab-aa15-418438433f4c",
+      "comment": "Verificar grelha 10x10 e frota",
+      "command": "assertText",
+      "target": "css=.cms-content > p:nth-child(3)",
+      "targets": [
+        ["css=.cms-content > p:nth-child(3)", "css:finder"],
+        ["xpath=//p[2]", "xpath:position"]
+      ],
+      "value": "Battleship is a turn-based 2-player game. Each player has a 10x10 grid with a fleet of five ships, of 5, 4, 3, 3 and 2 squares, placed at random at the start of the game. The players take turns firing at the opponent's grid and try to sink the enemy fleet. Hits are shown with fire and misses with a water splash. When a player hits an opponent's ship, they can fire again. The player who sinks the whole of their opponent's fleet wins the game."
+    }, {
+      "id": "418153a8-6642-4c2a-ba09-8f44c8ba061f",
+      "comment": "Verificar arma Simple missile",
+      "command": "assertText",
+      "target": "css=p:nth-child(7) > strong:nth-child(1)",
+      "targets": [
+        ["css=p:nth-child(7) > strong:nth-child(1)", "css:finder"],
+        ["xpath=//p[4]/strong", "xpath:position"],
+        ["xpath=//strong[contains(.,'Simple missile')]", "xpath:innerText"]
+      ],
+      "value": "Simple missile"
+    }]
+  }, {
+    "id": "358e4f17-10ae-4f23-8be0-82748eb43cfd",
+    "name": "UserStoryTest2",
+    "commands": [{
+      "id": "5b317508-07a0-47ca-8545-6be9ca77e799",
+      "comment": "Abrir página do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "926cbb5d-52cc-4d41-8080-b7302ca87ca6",
+      "comment": "Inicializar dimensao da janela",
+      "command": "setWindowSize",
+      "target": "1052x799",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fb253fe9-247e-4598-bac1-9f3474c50312",
+      "comment": "Clicar em Tic Tac Toe",
+      "command": "click",
+      "target": "xpath=//ul[3]/li[2]/a/span",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//ul[3]/li[2]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Tic Tac Toe')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9c534825-6f84-420b-9f68-eeb25f615f22",
+      "comment": "Verificar TicTacToe",
+      "command": "assertText",
+      "target": "css=.h3",
+      "targets": [
+        ["css=.h3", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Play Tic Tac Toe Online')]", "xpath:innerText"]
+      ],
+      "value": "Play Tic Tac Toe Online"
+    }, {
+      "id": "ec8c536d-6312-4c40-b25b-8c5fc1280eff",
+      "comment": "Regressar ao Battleship",
+      "command": "click",
+      "target": "linkText=Battleship",
+      "targets": [
+        ["linkText=Battleship", "linkText"],
+        ["css=.cdk-focused", "css:finder"],
+        ["xpath=//a[contains(@href, '/en/battleship')]", "xpath:href"],
+        ["xpath=//ul[3]/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Battleship')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d56a738c-7153-4eea-bc9d-aa2c9ba0ee33",
+      "comment": "Verificar Battleship",
+      "command": "assertText",
+      "target": "css=.h3",
+      "targets": [
+        ["css=.h3", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Battleship Online')]", "xpath:innerText"]
+      ],
+      "value": "Battleship Online"
+    }]
+  }, {
+    "id": "9b84e140-3015-4d2a-a7b5-cc42de917982",
+    "name": "UserStoryTest3",
+    "commands": [{
+      "id": "e83530af-53ae-4286-941e-dd2e9421120a",
+      "comment": "Abrir pagina do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "690f7c63-295d-4667-ba30-8fa6c33b86f7",
+      "comment": "Inicializar dimensão da janela",
+      "command": "setWindowSize",
+      "target": "1053x800",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "66d3cb8d-d1e9-4690-9d7f-f8833ab3065a",
+      "comment": "Verificar titulo do ranking diário",
+      "command": "assertText",
+      "target": "css=.d-flex > .c-gray-600",
+      "targets": [
+        ["css=.d-flex > .c-gray-600", "css:finder"],
+        ["xpath=//div[2]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Daily leaderboard, ends in')]", "xpath:innerText"]
+      ],
+      "value": "Daily leaderboard, ends in"
+    }, {
+      "id": "d0305b38-855a-4661-a24f-1765c177e65c",
+      "comment": "Verificar lista de jogadores e pontuações do ranking",
+      "command": "assertElementPresent",
+      "target": "css=.item:nth-child(1) .text-truncate",
+      "targets": [
+        ["css=.item:nth-child(1) .text-truncate", "css:finder"],
+        ["xpath=//div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Teresa')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "110ad929-1be9-4848-9ff5-c8caa3bf1920",
+      "comment": "Verificar tempo restante para o fim do ranking",
+      "command": "assertElementPresent",
+      "target": "css=.p-1:nth-child(1)",
+      "targets": [
+        ["css=.p-1:nth-child(1)", "css:finder"],
+        ["xpath=//countdown/span/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dd0bc338-94b7-426a-b68f-e651aba22c46",
+      "comment": "Clicar no link See all do ranking diario",
+      "command": "click",
+      "target": "linkText=See all",
+      "targets": [
+        ["linkText=See all", "linkText"],
+        ["css=.text-end > .btn", "css:finder"],
+        ["xpath=//a[contains(text(),'See all')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/en/t/eDO19IOGo')]", "xpath:href"],
+        ["xpath=//div[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'See all')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "fc783e22-a7ae-4886-a8f5-46080c783990",
+      "comment": "Esperar carregamento da página do torneio diário",
+      "command": "waitForElementPresent",
+      "target": "css=.tvh__name",
+      "targets": [],
+      "value": "30000"
+    }, {
+      "id": "f7258518-96f2-414d-9777-0800b6172e38",
+      "comment": "Verificar pagina completa do torneio diario",
+      "command": "assertElementPresent",
+      "target": "css=.tvh__name",
+      "targets": [
+        ["css=.tvh__name", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Battleships - 2026-12-06')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "530f262a-6ad9-4f12-9660-41878a9e4346",
+    "name": "UserStoryTest4",
+    "commands": [{
+      "id": "fbd2d00f-ac22-4710-aece-071a4c6754d3",
+      "comment": "Abrir pagina do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "791f06b3-632d-4dd2-aa94-0e2e451d323e",
+      "comment": "Inicializar dimensao da janela",
+      "command": "setWindowSize",
+      "target": "1051x797",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4a446838-59ba-4871-a2c6-6ccc449d612f",
+      "comment": "Verificar titulo das perguntas frequentes",
+      "command": "assertText",
+      "target": "css=.col-12 > h2",
+      "targets": [
+        ["css=.col-12 > h2", "css:finder"],
+        ["xpath=//section/div/div/div/h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Frequently asked questions')]", "xpath:innerText"]
+      ],
+      "value": "Frequently asked questions"
+    }, {
+      "id": "6cf467a5-090d-4868-8af7-988d58f7d107",
+      "comment": "Verificar pergunta sobre o número de navios",
+      "command": "assertText",
+      "target": "css=h3:nth-child(5)",
+      "targets": [
+        ["css=h3:nth-child(5)", "css:finder"],
+        ["xpath=//section/div/div/div/h3[2]", "xpath:position"],
+        ["xpath=//h3[contains(.,'How many ships are in Battleship?')]", "xpath:innerText"]
+      ],
+      "value": "How many ships are in Battleship?"
+    }, {
+      "id": "6171d024-fc50-4287-824d-f34de8a52a09",
+      "comment": "Verificar resposta sobre a frota de 5 navios",
+      "command": "assertText",
+      "target": "css=p:nth-child(6)",
+      "targets": [
+        ["css=p:nth-child(6)", "css:finder"],
+        ["xpath=//section/div/div/div/p[2]", "xpath:position"],
+        ["xpath=//p[contains(.,'Each player has five ships: one of 5 squares, one of 4, two of 3 and one of 2, so 17 squares in all to sink. On papergames.io the fleet is placed at random on your 10x10 grid when the game starts, so you can start firing right away.')]", "xpath:innerText"]
+      ],
+      "value": "Each player has five ships: one of 5 squares, one of 4, two of 3 and one of 2, so 17 squares in all to sink. On papergames.io the fleet is placed at random on your 10x10 grid when the game starts, so you can start firing right away."
+    }]
+  }],
+  "suites": [{
+    "id": "1856afd8-9da4-487b-a378-bc4f51d12ccd",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["14680749-e55d-4722-bb06-c5930fa2dc65"]
+  }],
+  "urls": ["https://papergames.io/en/battleship"],
+  "plugins": []
+}

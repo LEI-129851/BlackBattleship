@@ -5,6 +5,8 @@
 * **Duarte** — LEI-129851
 * **Daniel** — LEI-129853
 
+🎥 **[Ver Vídeo de Demonstração no YouTube](https://youtu.be/p-sBY5tEJL4)**
+
 ## Product Backlog
 
 **Jogo analisado:** Battleship Online – [papergames.io](https://papergames.io/en/battleship)

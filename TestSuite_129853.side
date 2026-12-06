@@ -1,0 +1,239 @@
+{
+  "id": "7b76f857-1173-42a5-848a-aaaa7541314b",
+  "version": "2.0",
+  "name": "TestSuite_129853",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "c738815a-c13e-486e-87de-61e0b36b689d",
+    "name": "UserStoryTest9",
+    "commands": [{
+      "id": "fec48a89-57a4-4a2c-9231-25de696b16c0",
+      "comment": "\tAbrir a página da batalha naval",
+      "command": "open",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b3bacf54-ae2b-44b0-b6a7-f0e8e657de5e",
+      "comment": "Definir o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "1280x800",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c49d8867-5cb6-41b2-96e8-5f0437341285",
+      "comment": "\tClicar em \"Play with a friend\"",
+      "command": "click",
+      "target": "css=.w-100:nth-child(1) > .btn-lg .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "32971805-74e7-4b6c-851f-a2a0a6a29944",
+      "comment": "Esperar que o link de convite apareça",
+      "command": "waitForElementPresent",
+      "target": "css=.copy-text > span",
+      "targets": [],
+      "value": "10000"
+    }, {
+      "id": "7f3cb2a4-bb96-4a5b-801b-c67728316ba3",
+      "comment": "Verificar que o link de convite é apresentado",
+      "command": "assertElementPresent",
+      "target": "css=.copy-text > span",
+      "targets": [
+        ["css=.copy-text > span", "css:finder"],
+        ["xpath=//div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'https://papergames.io/en/r/aW6MmmHoI/728')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "9ab5ad7d-bd35-47df-aaba-17fb75a10049",
+    "name": "UserStoryTest10",
+    "commands": [{
+      "id": "78a83066-9578-437e-b51b-e84d833d9392",
+      "comment": "Abrir a página da batalha naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5e2f355f-e0b8-4b45-88ad-0676cfaeec0c",
+      "comment": "Definir o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "1280x800",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b9488f49-fb78-483d-8372-a8ba9c0e95d5",
+      "comment": "\tClicar em \"Create tournament\"",
+      "command": "click",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1d6a36ae-6eac-48c6-9d1e-0620b0af21e4",
+      "comment": "Esperar que a página de criação de torneio carregue",
+      "command": "pause",
+      "target": "",
+      "targets": [],
+      "value": "2000"
+    }, {
+      "id": "13eb4c42-5a03-4174-9f3d-651c0f5f8259",
+      "comment": "Verificar que o título é \"Tournament creation\"",
+      "command": "assertText",
+      "target": "css=h1",
+      "targets": [
+        ["css=h1", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Tournament creation')]", "xpath:innerText"]
+      ],
+      "value": "Tournament creation"
+    }]
+  }, {
+    "id": "26bd857a-d919-4a46-92bd-3b3ac3fc7d1b",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "c7ea9794-3eb0-44f5-98cd-c43d078cb3ac",
+      "comment": "Abrir a página da batalha naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c57958c1-bed7-4fdf-b975-73b9a0168bc7",
+      "comment": "\tDefinir o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "945x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "25dc9b58-a22d-4828-8cb0-f8acee6cde10",
+      "comment": "\tAbrir o menu lateral",
+      "command": "click",
+      "target": "xpath=//button[.//*[@data-icon='bars']]",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b7db6f7b-8403-4063-8182-ec130e3f4ba8",
+      "comment": "Esperar que o menu abra",
+      "command": "pause",
+      "target": "",
+      "targets": [],
+      "value": "1000"
+    }, {
+      "id": "4b013f81-c73e-4ec6-8acb-2baacd479508",
+      "comment": "Clicar em \"My tournaments\"",
+      "command": "click",
+      "target": "linkText=My tournaments",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//ul[3]/li[2]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'My tournaments')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "cdc75ba9-16fe-4945-b97e-94bc0152255b",
+      "comment": "Esperar que a página dos torneios carregue",
+      "command": "pause",
+      "target": "",
+      "targets": [],
+      "value": "2000"
+    }, {
+      "id": "e95ad011-e009-4742-825e-9b029aa1c474",
+      "comment": "Verificar que a página \"My tournaments\" é apresentada",
+      "command": "assertText",
+      "target": "css=.mb-0",
+      "targets": [
+        ["css=.mb-0", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'My tournaments')]", "xpath:innerText"]
+      ],
+      "value": "My tournaments"
+    }]
+  }, {
+    "id": "1723fc84-e764-47ce-80f5-5f49aa2e0681",
+    "name": "UserStoryTest12",
+    "commands": [{
+      "id": "6714261c-cb64-4c45-ba22-30cd2f2411d2",
+      "comment": "Abrir a página da batalha naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1f2d7250-0294-4640-b452-708c7269408b",
+      "comment": "\tDefinir o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "945x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "61a4d01e-afb2-4382-830d-c3e166adff38",
+      "comment": "\tAbrir o menu lateral",
+      "command": "click",
+      "target": "xpath=//button[.//*[@data-icon='bars']]",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1def9bca-41e5-4af9-b0b0-32f429c29903",
+      "comment": "Esperar que o menu abra",
+      "command": "pause",
+      "target": "",
+      "targets": [],
+      "value": "1000"
+    }, {
+      "id": "7f1d251b-30b5-445b-b530-b06aaa083fe4",
+      "comment": "Clicar em \"Remove ads\"",
+      "command": "click",
+      "target": "linkText=Remove ads",
+      "targets": [
+        ["linkText=Remove ads", "linkText"],
+        ["css=.nav:nth-child(4) > .nav-item:nth-child(4) > a", "css:finder"],
+        ["xpath=//a[contains(@href, '/en/pricing/plus')]", "xpath:href"],
+        ["xpath=//ul[4]/li[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Remove ads')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c926893c-7c3b-469b-8ebb-8af4b5e73acd",
+      "comment": "Esperar que a página do plano carregue",
+      "command": "pause",
+      "target": "",
+      "targets": [],
+      "value": "2000"
+    }, {
+      "id": "eda40d8c-5a79-486e-909f-a2d51a2a49bd",
+      "comment": "Verificar que a página do plano para remover anúncios é apresentada",
+      "command": "assertText",
+      "target": "css=.c-gray-800",
+      "targets": [
+        ["css=.c-gray-800", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'The ads go away. For both of you.')]", "xpath:innerText"]
+      ],
+      "value": "The ads go away. For both of you."
+    }]
+  }],
+  "suites": [{
+    "id": "261a6d1d-aade-4157-81b2-7ed98a7a56b9",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["c738815a-c13e-486e-87de-61e0b36b689d"]
+  }],
+  "urls": ["https://papergames.io/en/battleship"],
+  "plugins": []
+}
